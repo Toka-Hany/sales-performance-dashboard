@@ -33,3 +33,5 @@ An interactive Power BI dashboard analyzing 9,360 sales transactions from 2020-2
 
 ## Dataset
 9,360 records covering 2020-2021: product, retailer, region, state, sales method, gender, units sold, price per unit, and total sales.
+
+Source: [Supermarket Sales dataset on Kaggle](https://www.kaggle.com/datasets/bcscuwe1/supermarket-sales)
