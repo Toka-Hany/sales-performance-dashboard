@@ -20,6 +20,11 @@ An interactive Power BI dashboard analyzing 9,360 sales transactions from 2020-2
 
 ![Dashboard Screenshot 3](images/Screenshot%202026-12-01%20024616.png)
 
+## Data Cleaning & Preparation
+- Prepared the source in Excel: renamed columns (Total to Total Revenues, cogs to COGS), removed the redundant gross margin percentage column, and converted dates from text to a proper date format. The raw data contained no duplicates or missing values.
+- In Power Query: assigned the correct data type to every column, extracted the hour from the Time column, and created two single-value support tables (goal and max) feeding the KPI card and the rating gauge.
+- In DAX: created calculated columns for time-of-day analysis (TIME PERIOD: Morning/Afternoon/Night, and Rush Quarter) plus measures for average gross income and invoice count.
+
 
 ## Tools & Techniques
 - Power BI: report design, interactive slicers, custom theme.
