@@ -14,6 +14,12 @@ An interactive Power BI dashboard analyzing 9,360 sales transactions from 2020-2
 
 ## Dashboard Preview
 
+![Dashboard Screenshot 1](images/Screenshot%202026-12-01%20024536.png)
+
+![Dashboard Screenshot 2](images/Screenshot%202026-12-01%20024603.png)
+
+![Dashboard Screenshot 3](images/Screenshot%202026-12-01%20024616.png)
+
 
 ## Tools & Techniques
 - Power BI: report design, interactive slicers, custom theme.
